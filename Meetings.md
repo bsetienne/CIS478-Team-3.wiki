@@ -1,2 +1,2 @@
 # Monday, September 19th
-11:40 AM
+11:40 AM - 
