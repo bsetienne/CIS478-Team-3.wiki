@@ -6,6 +6,7 @@ None
 
 # Monday, September 26th
 ### Information:
-Discussed 
+Finished up user story discussions and issues on GitHub.
 ### Absences:
+None
 
