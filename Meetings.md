@@ -16,4 +16,10 @@ Discussed and Created Design Documentation.
 ### Absences:
 None 
 
+# Monday, October 10th
+### Information:
+Discussed our progress with phase 1 coding and other issues we needed to address.
+### Absences:
+None 
+
  
