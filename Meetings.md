@@ -22,4 +22,33 @@ Discussed our progress with phase 1 coding and other issues we needed to address
 ### Absences:
 None 
 
+# Monday, October 17th
+### Information:
+Discussed more phase 1 coding and started on our phase 1 demo.
+### Absences:
+None 
+
+# Monday, October 24th
+### Information:
+Continued Phase 1 demo and wrapped up phase 1 coding. 
+### Absences:
+None 
+
+# Monday, October 31st
+### Information:
+Discussed completion of phase 1 demo.
+### Absences:
+None 
+
+# Wednesday, November 9th
+### Information:
+Presented phase 1 demo.
+### Absences:
+None 
+
+# Monday, November 14th
+### Information:
+Discussed phase 2 coding progress and GitHub issues. 
+### Absences: 
+None 
  
