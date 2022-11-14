@@ -1,5 +1,10 @@
 # Monday, September 19th
 ### Information:
-Discussed user story and made sure that we have the required software installed for our project.
+Discussed user stories and made sure that we have the required software installed for our project.
 ### Absences: 
-None
+
+# Monday, September 26th
+### Information:
+Discussed 
+### Absences:
+
