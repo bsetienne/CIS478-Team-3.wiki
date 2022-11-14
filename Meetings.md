@@ -2,6 +2,7 @@
 ### Information:
 Discussed user stories and made sure that we have the required software installed for our project.
 ### Absences: 
+None
 
 # Monday, September 26th
 ### Information:
