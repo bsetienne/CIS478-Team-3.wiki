@@ -10,3 +10,10 @@ Finished up user story discussions and issues on GitHub.
 ### Absences:
 None
 
+# Monday, October 3rd
+### Information:
+Discussed and Created Design Documentation.
+### Absences:
+None 
+
+ 
