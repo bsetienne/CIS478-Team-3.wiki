@@ -51,4 +51,22 @@ None
 Discussed phase 2 coding progress and GitHub issues. 
 ### Absences: 
 None 
+
+# Monday, November 21st
+### Information:
+Discussed what to improve more on in phase II.
+### Absences:
+None 
+
+# Monday, November 28th
+### Information:
+Discussed GitHub issues with branches.
+### Absences:
+None 
+
+# Wednesday, November 30th
+### Information:
+Discussed finishing up the phase II demo and issues that needed to be addressed within the game. 
+### Absences:
+None 
  
